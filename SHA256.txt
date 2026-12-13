@@ -1,0 +1,2 @@
+789275bf39f2625e57ad8603f6e3b00257b61cef3e540144e850cbacb5c71c83  Vector-Motion-Live-Integrada.iso
+1e50ac108f1ace68f1a6507f378aac72be46ca06659ec47063335fb4cf8c04fb  VMSTUDIO.img
